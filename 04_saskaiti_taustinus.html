@@ -34,8 +34,8 @@ main{position:absolute;top:94px;left:0;right:0;bottom:0;padding:22px 32px}
 svg text{user-select:none}
 .key{cursor:pointer;transition:fill .15s}
 
-.msg.ok::before{content:'✓ ';font-weight:700}
-.msg.err::before{content:'✗ ';font-weight:700}
+.msg.ok:not(:empty)::before{content:'✓ ';font-weight:700}
+.msg.err:not(:empty)::before{content:'✗ ';font-weight:700}
 #teams{display:flex;gap:8px;margin-left:auto;margin-right:16px}
 .team{background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);border-radius:12px;padding:4px 12px;display:flex;flex-direction:column;align-items:center;font-size:16px;line-height:1.1}
 .team b{font-size:24px}
@@ -319,8 +319,16 @@ M.teams = (() => {
 /* ===== Lapas mērogošana 16:9 un pilnekrāns ===== */
 (function () {
   const st = document.getElementById('stage');
-  function fit() { const s = Math.min(window.innerWidth / 1600, window.innerHeight / 900); st.style.transform = `translate(-50%,-50%) scale(${s})`; }
-  window.addEventListener('resize', fit); fit();
+  /* Mērogo 16:9 skatuvi; ja iframe vēl nav redzams (izmērs 0), gaida, līdz tas parādās. */
+  function fit() {
+    const w = document.documentElement.clientWidth || window.innerWidth, h = document.documentElement.clientHeight || window.innerHeight;
+    if (!w || !h) return;
+    st.style.transform = `translate(-50%,-50%) scale(${Math.min(w / 1600, h / 900)})`;
+  }
+  window.addEventListener('resize', fit); window.addEventListener('load', fit);
+  document.addEventListener('visibilitychange', fit);
+  if (window.ResizeObserver) new ResizeObserver(fit).observe(document.documentElement);
+  fit();
   document.getElementById('btnFs').onclick = () => {
     if (document.fullscreenElement) document.exitFullscreen();
     else (document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen).call(document.documentElement);
