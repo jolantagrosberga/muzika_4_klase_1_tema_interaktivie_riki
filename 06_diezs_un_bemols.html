@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diēzs un bemols – Mūzika 4. klase</title>
+<style>
+@font-face{font-family:'NotoMusicSub';src:url(data:font/woff;base64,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) format('woff')}
+:root{--z:#1F4E79;--z2:#2E74B5;--o:#C75000;--bg:#F3F7FC;--l:#DCE7F3;--ok:#2E7D32;--err:#C62828;--txt:#1E2B3A}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#E9EFF6;overflow:hidden;font-family:Candara,Aptos,'Segoe UI',Calibri,sans-serif;color:var(--txt)}
+#stage{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:center center;background:var(--bg);overflow:hidden;box-shadow:0 0 30px rgba(0,0,0,.12)}
+header{height:88px;background:var(--z);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 32px;border-bottom:6px solid var(--o)}
+header .sub{font-size:20px;opacity:.85;letter-spacing:.5px}
+header h1{margin:2px 0 0;font-size:34px;font-weight:700;white-space:nowrap}
+header .hbtn{display:flex;gap:12px}
+header button{background:rgba(255,255,255,.14);color:#fff;border:2px solid rgba(255,255,255,.55);border-radius:12px;font:inherit;font-size:18px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+header button:hover{background:rgba(255,255,255,.28)}
+main{position:absolute;top:94px;left:0;right:0;bottom:0;padding:22px 32px}
+.card{background:#fff;border-radius:18px;box-shadow:0 2px 10px rgba(31,78,121,.12);padding:20px 24px}
+.btn{font:inherit;font-size:24px;font-weight:700;border:none;border-radius:14px;padding:12px 22px;cursor:pointer;background:var(--z2);color:#fff;transition:transform .08s,background .2s}
+.btn:hover{filter:brightness(1.08)}
+.btn:active{transform:scale(.97)}
+.btn.o{background:var(--o)}
+.btn.g{background:#fff;color:var(--z);border:3px solid var(--z2)}
+.btn.sel{background:var(--o);color:#fff;border-color:var(--o)}
+.btn:disabled{opacity:.4;cursor:default}
+.lbl{font-size:20px;color:var(--z2);font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.big{font-size:30px;line-height:1.35}
+.msg{font-size:28px;line-height:1.35;min-height:44px}
+.msg.ok{color:var(--ok)} .msg.err{color:var(--err)}
+.tag{display:inline-block;background:var(--l);color:var(--z);border-radius:10px;padding:4px 12px;font-weight:700}
+.score{font-size:24px;color:var(--z);font-weight:700}
+svg text{user-select:none}
+.key{cursor:pointer;transition:fill .15s}
+
+.msg.ok::before{content:'✓ ';font-weight:700}
+.msg.err::before{content:'✗ ';font-weight:700}
+#teams{display:flex;gap:8px;margin-left:auto;margin-right:16px}
+.team{background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);border-radius:12px;padding:4px 12px;display:flex;flex-direction:column;align-items:center;font-size:16px;line-height:1.1}
+.team b{font-size:24px}
+.team.on{background:var(--o);border-color:#fff}
+
+#tabs{display:flex;gap:14px;margin-bottom:16px}
+#up{display:grid;grid-template-columns:1fr 440px;gap:22px;height:262px}
+#txt{font-size:28px;line-height:1.35}
+#sv{width:100%;height:100%}
+#ctl{display:flex;gap:14px;margin-top:16px;align-items:center}
+#ctl .btn{font-size:28px}
+#kb{margin-top:16px;height:300px;padding:8px}
+#kv{width:100%;height:100%}
+.big{font-size:34px;font-weight:700;color:var(--o)}
+</style>
+</head>
+<body>
+<div id="stage">
+<header>
+  <div><div class="sub">Mūzika · 4. klase · 4.1. tēma · 40.–44. slaids</div><h1>Diēzs un bemols</h1></div>
+  <div id="teams"></div>
+  <div class="hbtn"><button id="btnTeams" title="Komandu spēle">Komandas: nav</button><button id="btnReset" title="Sākt no jauna">↺ Sākt no jauna</button><button id="btnFs" title="Pilnekrāna režīms">⛶ Pilnekrāns</button></div>
+</header>
+<main>
+<div id="tabs"><button class="btn sel" id="t1">1. Izpēti</button><button class="btn g" id="t2">2. Atrodi taustiņu</button></div>
+<div id="up">
+  <div class="card"><div id="txt"></div><div class="msg" id="msg"></div></div>
+  <div class="card" style="padding:6px 10px"><svg id="sv" viewBox="0 0 420 250"></svg></div>
+</div>
+<div id="ctl"></div>
+<div class="card" id="kb"><svg id="kv" viewBox="0 0 1500 300"></svg></div>
+</main>
+</div>
+<script>
+/* ===== Kopīgā mūzikas bibliotēka (nošu līnijas, klaviatūra, skaņa) ===== */
+const M = (() => {
+  const L = ['do', 're', 'mi', 'fa', 'sol', 'la', 'si'];
+  const LC = ['Do', 'Re', 'Mi', 'Fa', 'Sol', 'La', 'Si'];
+  const SEM = [0, 2, 4, 5, 7, 9, 11];
+  const ROM = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'];
+  const SH = '♯', FL = '♭';
+  const NS = 'http://www.w3.org/2000/svg';
+
+  /* nots = {d: diatoniskais indekss (oktāva*7 + burts), a: -1 | 0 | 1} ; do (C4) = 28 */
+  const letter = d => ((d % 7) + 7) % 7;
+  const octave = d => Math.floor(d / 7);
+  const midi = n => 12 * (octave(n.d) + 1) + SEM[letter(n.d)] + (n.a || 0);
+  const accSym = a => a === 1 ? SH : a === -1 ? FL : '';
+  const name = n => L[letter(n.d)] + accSym(n.a || 0);
+  const shuffle = arr => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+  /* ---- Mažora uzbūve (T-T-P-T-T-T-P) ---- */
+  const STEPS = [2, 2, 1, 2, 2, 2, 1];
+  function majorScale(tonicLetter, startOct = 4) {
+    const d0 = startOct * 7 + tonicLetter; const out = [];
+    let m0 = 12 * (startOct + 1) + SEM[tonicLetter];
+    let target = m0;
+    for (let i = 0; i < 8; i++) {
+      const d = d0 + i;
+      const nat = 12 * (octave(d) + 1) + SEM[letter(d)];
+      out.push({ d, a: target - nat });
+      target += STEPS[i % 7];
+    }
+    return out;
+  }
+  /* atslēgas zīmes mažorā: [{d, a}] augšējā oktāvā, kā pieņemts vijoles atslēgā */
+  const SHARP_POS = [38, 35, 39, 36, 33, 37, 34]; // fa, do, sol, re, la, mi, si
+  const FLAT_POS = [34, 37, 33, 36, 32, 35, 31];  // si, mi, la, re, sol, do, fa
+  function keySig(tonicLetter) {
+    const sc = majorScale(tonicLetter, 4).slice(0, 7);
+    const sharps = sc.filter(n => n.a === 1).map(n => letter(n.d));
+    const flats = sc.filter(n => n.a === -1).map(n => letter(n.d));
+    if (sharps.length) return SHARP_POS.filter(d => sharps.includes(letter(d))).map(d => ({ d, a: 1 }));
+    if (flats.length) return FLAT_POS.filter(d => flats.includes(letter(d))).map(d => ({ d, a: -1 }));
+    return [];
+  }
+
+  /* ---- Skaņa (Web Audio) ---- */
+  let ctx;
+  function ac() { if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state === 'suspended') ctx.resume(); return ctx; }
+  function tone(m, dur = 0.8, when = 0) {
+    const c = ac(), t = c.currentTime + 0.03 + when, f = 440 * Math.pow(2, (m - 69) / 12);
+    const g = c.createGain();
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(0.3, t + 0.015);
+    g.gain.exponentialRampToValueAtTime(0.12, t + 0.25);
+    g.gain.exponentialRampToValueAtTime(0.0006, t + dur + 0.5);
+    g.connect(c.destination);
+    [[1, 'triangle', 1], [2, 'sine', 0.3], [3, 'sine', 0.1]].forEach(([h, ty, v]) => {
+      const o = c.createOscillator(), gg = c.createGain();
+      o.type = ty; o.frequency.value = f * h; gg.gain.value = v;
+      o.connect(gg); gg.connect(g); o.start(t); o.stop(t + dur + 0.6);
+    });
+  }
+  let timers = [];
+  function stop() { timers.forEach(clearTimeout); timers = []; }
+  /* list: [{m, beats, onStart}] ; atgriež kopējo ilgumu ms */
+  function sequence(list, bpm = 96, onEnd) {
+    stop(); ac();
+    const q = 60 / bpm; let t = 0;
+    list.forEach(x => {
+      if (x.m != null) tone(x.m, Math.max(0.3, x.beats * q * 0.9), t);
+      if (x.onStart) timers.push(setTimeout(x.onStart, t * 1000 + 30));
+      t += x.beats * q;
+    });
+    if (onEnd) timers.push(setTimeout(onEnd, t * 1000 + 200));
+    return t * 1000;
+  }
+
+  /* ---- SVG ---- */
+  function el(tag, attrs, parent) {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function txt(parent, x, y, s, attrs = {}) { const t = el('text', Object.assign({ x, y }, attrs), parent); t.textContent = s; return t; }
+
+  /* Nošu līnijas. opts: x, y (augšējā līnija), w, gap, clef, key:[{d,a}], time:[2,4] */
+  function staff(svg, o) {
+    const gap = o.gap || 20, g = el('g', {}, svg);
+    const yOf = d => o.y + (38 - d) * gap / 2;
+    for (let i = 0; i < 5; i++) el('line', { x1: o.x, x2: o.x + o.w, y1: o.y + i * gap, y2: o.y + i * gap, stroke: '#222', 'stroke-width': Math.max(1.2, gap / 16) }, g);
+    let cx = o.x + gap * 0.4;
+    if (o.clef !== false) { txt(g, cx, yOf(32), '\u{1D11E}', { 'font-family': 'NotoMusicSub', 'font-size': gap * 4, fill: '#111' }); cx += gap * 3.8; }
+    const keyG = el('g', {}, g);
+    (o.key || []).forEach(k => { accidental(keyG, cx + gap * 0.5, yOf(k.d), k.a, gap); cx += gap * 1.05; });
+    if (o.key && o.key.length) cx += gap * 0.4;
+    if (o.time) {
+      const fs = gap * 2.1, fx = cx + gap * 0.9;
+      txt(g, fx, o.y + gap * 1.75, String(o.time[0]), { 'font-family': 'Georgia,serif', 'font-weight': '700', 'font-size': fs, 'text-anchor': 'middle' });
+      txt(g, fx, o.y + gap * 3.75, String(o.time[1]), { 'font-family': 'Georgia,serif', 'font-weight': '700', 'font-size': fs, 'text-anchor': 'middle' });
+      cx += gap * 2.2;
+    }
+    return { g, gap, yOf, x0: cx + gap * 0.6, x1: o.x + o.w, top: o.y, bottom: o.y + 4 * gap, keyG };
+  }
+  function accidental(g, x, y, a, gap, color = '#111') {
+    if (!a) return null;
+    return txt(g, x, y + (a === -1 ? gap * 0.32 : 0), accSym(a), { 'font-family': 'NotoMusicSub', 'font-size': gap * 4, fill: color, 'text-anchor': 'middle' });
+  }
+  /* Nošu galviņa. opts: a, color, hollow, stem ('up'|'down'|null), stemLen, flag, showAcc */
+  function note(st, x, d, op = {}) {
+    const gap = st.gap, y = st.yOf(d), g = el('g', {}, st.g), col = op.color || '#111';
+    const lw = Math.max(1.2, gap / 16);
+    for (let k = 28; k >= d; k -= 2) el('line', { x1: x - gap * 0.95, x2: x + gap * 0.95, y1: st.yOf(k), y2: st.yOf(k), stroke: '#222', 'stroke-width': lw }, g);
+    for (let k = 40; k <= d; k += 2) el('line', { x1: x - gap * 0.95, x2: x + gap * 0.95, y1: st.yOf(k), y2: st.yOf(k), stroke: '#222', 'stroke-width': lw }, g);
+    const rx = gap * 0.66, ry = gap * 0.47;
+    el('ellipse', { cx: x, cy: y, rx, ry, transform: `rotate(-20 ${x} ${y})`, fill: op.hollow ? '#fff' : col, stroke: col, 'stroke-width': op.hollow ? gap * 0.16 : 0 }, g);
+    if (op.a && op.showAcc !== false) accidental(g, x - gap * 1.55, y, op.a, gap, col);
+    let tip = null;
+    if (op.stem) {
+      const len = op.stemLen || gap * 3.5;
+      if (op.stem === 'up') { el('line', { x1: x + rx - lw / 2, x2: x + rx - lw / 2, y1: y - 2, y2: y - len, stroke: col, 'stroke-width': lw * 1.3 }, g); tip = { x: x + rx - lw / 2, y: y - len }; }
+      else { el('line', { x1: x - rx + lw / 2, x2: x - rx + lw / 2, y1: y + 2, y2: y + len, stroke: col, 'stroke-width': lw * 1.3 }, g); tip = { x: x - rx + lw / 2, y: y + len }; }
+      if (op.flag) {
+        const s = op.stem === 'up' ? 1 : -1;
+        el('path', { d: `M${tip.x} ${tip.y} q ${gap * 0.2} ${gap * 1.1 * s} ${gap * 1.05} ${gap * 1.6 * s} q ${gap * 0.4} ${gap * 0.7 * s} ${-gap * 0.05} ${gap * 1.6 * s}`, fill: 'none', stroke: col, 'stroke-width': lw * 1.6 }, g);
+      }
+    }
+    return { g, x, y, tip };
+  }
+  /* Melodija ar ritmu: notes [{d,a,beats}] ; barBeats; atgriež galviņu sarakstu */
+  function melody(st, notes, o = {}) {
+    const x0 = st.x0 + (o.pad || 0), x1 = st.x1 - st.gap * 1.2;
+    const gap = st.gap, heads = [];
+    const total = notes.length;
+    const bars = []; let acc = 0;
+    notes.forEach((n, i) => { acc += n.beats || 1; if (o.barBeats && Math.abs(acc % o.barBeats) < 1e-6 && i < total - 1) bars.push(i); });
+    const slot = (x1 - x0) / (total + bars.length * 0.6);
+    let x = x0 + slot * 0.5;
+    const pos = [];
+    notes.forEach((n, i) => { pos.push(x); x += slot; if (bars.includes(i)) x += slot * 0.6; });
+    const rhythm = !!o.barBeats;
+    const dir = n => (n.d >= 35 ? 'down' : 'up');
+    // grupas (astotdaļu pāri vienā sitienā)
+    const groups = []; let beat = 0;
+    for (let i = 0; i < total; i++) {
+      const n = notes[i];
+      if (rhythm && n.beats === 0.5 && i + 1 < total && notes[i + 1].beats === 0.5 && Math.abs(beat % 1) < 1e-6) { groups.push([i, i + 1]); beat += 1; i++; }
+      else { groups.push([i]); beat += rhythm ? n.beats : 1; }
+    }
+    groups.forEach(gr => {
+      if (!rhythm) { gr.forEach(i => heads[i] = note(st, pos[i], notes[i].d, { a: notes[i].a, color: o.color })); return; }
+      if (gr.length === 1) {
+        const i = gr[0], n = notes[i];
+        heads[i] = note(st, pos[i], n.d, { a: n.a, color: o.color, hollow: n.beats >= 2, stem: n.beats <= 2 ? dir(n) : null, flag: n.beats === 0.5 });
+      } else {
+        const [a, b] = gr, na = notes[a], nb = notes[b];
+        const far = Math.abs(na.d - 34) >= Math.abs(nb.d - 34) ? na : nb;
+        const sd = dir(far);
+        const ya = st.yOf(na.d), yb = st.yOf(nb.d);
+        const len = gap * 3.5;
+        let ea = sd === 'up' ? ya - len : ya + len, eb = sd === 'up' ? yb - len : yb + len;
+        // vienota sija: vidējais, ar nelielu slīpumu
+        const mid = sd === 'up' ? Math.min(ea, eb) : Math.max(ea, eb);
+        const slope = Math.max(-gap * 0.5, Math.min(gap * 0.5, (yb - ya) * 0.35));
+        ea = mid - slope / 2; eb = mid + slope / 2;
+        if (sd === 'up') { const m = Math.min(ya - gap * 2.6, yb - gap * 2.6); ea = Math.min(ea, m); eb = Math.min(eb, m + slope); }
+        else { const m = Math.max(ya + gap * 2.6, yb + gap * 2.6); ea = Math.max(ea, m); eb = Math.max(eb, m + slope); }
+        heads[a] = note(st, pos[a], na.d, { a: na.a, color: o.color, stem: sd, stemLen: Math.abs(ea - ya) });
+        heads[b] = note(st, pos[b], nb.d, { a: nb.a, color: o.color, stem: sd, stemLen: Math.abs(eb - yb) });
+        const ta = heads[a].tip, tb = heads[b].tip, bw = gap * 0.5 * (sd === 'up' ? 1 : -1);
+        heads[b].beam = el('path', { d: `M${ta.x} ${ta.y} L${tb.x} ${tb.y} L${tb.x} ${tb.y + bw} L${ta.x} ${ta.y + bw} Z`, fill: o.color || '#111' }, st.g);
+      }
+    });
+    const lw = Math.max(1.2, gap / 16);
+    bars.forEach(i => { const bx = (pos[i] + pos[i + 1]) / 2; el('line', { x1: bx, x2: bx, y1: st.top, y2: st.bottom, stroke: '#222', 'stroke-width': lw * 1.2 }, st.g); });
+    if (o.final) {
+      const fx = st.x1 - gap * 0.4;
+      el('line', { x1: fx - gap * 0.45, x2: fx - gap * 0.45, y1: st.top, y2: st.bottom, stroke: '#222', 'stroke-width': lw * 1.2 }, st.g);
+      el('rect', { x: fx - gap * 0.22, y: st.top, width: gap * 0.3, height: 4 * gap, fill: '#222' }, st.g);
+    }
+    return { heads, pos };
+  }
+
+  /* Klaviatūra. opts: x,y,w,h, from, to (midi, baltie gali), labels(bool) ; atgriež {keys: Map midi->{rect,cx,black}} */
+  function keyboard(svg, o) {
+    const g = el('g', { class: 'kbd' }, svg); const keys = new Map();
+    const isBlack = m => [1, 3, 6, 8, 10].includes(((m % 12) + 12) % 12);
+    const whites = []; for (let m = o.from; m <= o.to; m++) if (!isBlack(m)) whites.push(m);
+    const ww = o.w / whites.length, bw = ww * 0.6, bh = o.h * 0.62;
+    whites.forEach((m, i) => {
+      const r = el('rect', { x: o.x + i * ww, y: o.y, width: ww, height: o.h, rx: 6, fill: '#fff', stroke: '#33475b', 'stroke-width': 2, class: 'key white', 'data-m': m }, g);
+      keys.set(m, { rect: r, cx: o.x + i * ww + ww / 2, black: false, base: '#fff' });
+    });
+    const blackG = el('g', {}, g);
+    whites.forEach((m, i) => {
+      if (m + 1 <= o.to && isBlack(m + 1)) {
+        const x = o.x + (i + 1) * ww - bw / 2;
+        const r = el('rect', { x, y: o.y, width: bw, height: bh, rx: 4, fill: '#1d2733', stroke: '#0d141c', 'stroke-width': 1.5, class: 'key black', 'data-m': m + 1 }, blackG);
+        keys.set(m + 1, { rect: r, cx: x + bw / 2, black: true, base: '#1d2733' });
+      }
+    });
+    if (o.labels) {
+      whites.forEach((m, i) => {
+        const l = [0, 2, 4, 5, 7, 9, 11].indexOf(m % 12);
+        txt(g, o.x + i * ww + ww / 2, o.y + o.h - 16, L[l], { 'text-anchor': 'middle', 'font-size': Math.min(26, ww * 0.42), fill: '#1F4E79', 'font-weight': 700, 'pointer-events': 'none' });
+      });
+    }
+    function paint(m, color) { const k = keys.get(m); if (k) k.rect.setAttribute('fill', color || k.base); }
+    function reset() { keys.forEach((k) => k.rect.setAttribute('fill', k.base)); }
+    if (o.onKey) g.addEventListener('pointerdown', e => { const m = e.target.getAttribute && e.target.getAttribute('data-m'); if (m) o.onKey(+m, e); });
+    return { g, keys, paint, reset, ww, bh, isBlack, blackG, whites };
+  }
+
+  /* akords un tonalitātes iedibināšana (I–IV–V–I) */
+  function chord(ms, dur = 0.9, when = 0) { ms.forEach(m => tone(m, dur, when)); }
+  function cadence(tonicLetter, startOct = 4) {
+    const s = majorScale(tonicLetter, startOct).map(midi);
+    const lo = x => x - 12;
+    const seqs = [[lo(s[0]), s[0], s[2], s[4]], [lo(s[3]), s[3], s[5], s[7]], [lo(s[4]), s[1] + 12, s[4], s[6]], [lo(s[0]), s[0], s[2], s[4]]];
+    stop(); ac();
+    seqs.forEach((c, i) => chord(c, i === 3 ? 1.1 : 0.55, i * 0.62));
+    return 4 * 620 + 400;
+  }
+
+  return { chord, cadence, L, LC, SEM, ROM, SH, FL, letter, octave, midi, name, accSym, shuffle, STEPS, majorScale, keySig, tone, sequence, stop, el, txt, staff, note, melody, keyboard, accidental, ac };
+})();
+
+/* ===== Komandu režīms ===== */
+M.teams = (() => {
+  const T = { n: 0, cur: 0, pts: [] };
+  const box = document.getElementById('teams'), btn = document.getElementById('btnTeams');
+  function render() {
+    if (!box) return;
+    if (!T.n) { box.innerHTML = ''; if (btn) btn.textContent = 'Komandas: nav'; return; }
+    if (btn) btn.textContent = 'Komandas: ' + T.n;
+    box.innerHTML = T.pts.map((p, i) => `<div class="team ${i === T.cur ? 'on' : ''}"><span>${i + 1}. komanda</span><b>${p}</b></div>`).join('');
+  }
+  if (btn) btn.onclick = () => { T.n = T.n === 0 ? 2 : T.n === 4 ? 0 : T.n + 1; T.pts = Array(T.n).fill(0); T.cur = 0; render(); };
+  T.result = ok => { if (!T.n) return; if (ok) T.pts[T.cur]++; T.cur = (T.cur + 1) % T.n; render(); };
+  T.reset = () => { T.pts = Array(T.n).fill(0); T.cur = 0; render(); };
+  T.current = () => T.n ? `${T.cur + 1}. komanda` : '';
+  render();
+  return T;
+})();
+
+/* ===== Lapas mērogošana 16:9 un pilnekrāns ===== */
+(function () {
+  const st = document.getElementById('stage');
+  function fit() { const s = Math.min(window.innerWidth / 1600, window.innerHeight / 900); st.style.transform = `translate(-50%,-50%) scale(${s})`; }
+  window.addEventListener('resize', fit); fit();
+  document.getElementById('btnFs').onclick = () => {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else (document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen).call(document.documentElement);
+  };
+  document.getElementById('btnReset').onclick = () => { M.stop(); if (window.resetTool) window.resetTool(); else location.reload(); };
+})();
+
+</script>
+<script>
+const kv = document.getElementById('kv'), sv = document.getElementById('sv'), msg = document.getElementById('msg'), txt = document.getElementById('txt'), ctl = document.getElementById('ctl');
+const WH = [60, 62, 64, 65, 67, 69, 71, 72];
+const BLACK = { 61: ['do♯', 're♭'], 63: ['re♯', 'mi♭'], 66: ['fa♯', 'sol♭'], 68: ['sol♯', 'la♭'], 70: ['la♯', 'si♭'] };
+let kb, tab = 1, sel = null, acc = 0;
+function say(s, c) { msg.innerHTML = s; msg.className = 'msg ' + (c || ''); }
+const nameOf = (d, a) => M.name({ d, a });
+function drawKb(onKey) { kv.innerHTML = ''; kb = M.keyboard(kv, { x: 20, y: 8, w: 1460, h: 284, from: 60, to: 72, labels: true, onKey }); }
+function drawStaff(d, a, nat) {
+  sv.innerHTML = ''; const st = M.staff(sv, { x: 6, y: 60, w: 408, gap: 22 });
+  if (d != null) {
+    M.note(st, 260, d, { a, color: a || nat ? '#C75000' : '#111' });
+    if (nat) M.txt(st.g, 260 - 22 * 1.55, st.yOf(d), '\u266E', { 'font-family': 'NotoMusicSub', 'font-size': 88, fill: '#C75000', 'text-anchor': 'middle' });
+    M.txt(sv, 260, 240, nameOf(d, a), { 'text-anchor': 'middle', 'font-size': 34, 'font-weight': 700, fill: '#C75000' });
+  }
+}
+/* ---- 1. Izpēti ---- */
+function startExplore() {
+  tab = 1; setTabs(); sel = null; acc = 0;
+  txt.innerHTML = '<b>Alterācijas zīmes</b> paaugstina vai pazemina skaņu par pustoni.<br><span class="big">♯</span> <b>diēzs</b> paaugstina par pustoni, <span class="big">♭</span> <b>bemols</b> pazemina par pustoni, <span class="big">♮</span> <b>bekars</b> atceļ diēzu vai bemolu.';
+  say('Uzklikšķini uz balta taustiņa un tad izvēlies diēzu vai bemolu!');
+  ctl.innerHTML = '<button class="btn o" id="bS" disabled>♯ Paaugstināt par pustoni</button><button class="btn" id="bF" disabled>♭ Pazemināt par pustoni</button><button class="btn g" id="b0" disabled>♮ Bekars – atcelt zīmi</button>';
+  document.getElementById('bS').onclick = () => alter(1);
+  document.getElementById('bF').onclick = () => alter(-1);
+  document.getElementById('b0').onclick = () => alter(0);
+  drawKb(m => {
+    if (kb.keys.get(m).black) { M.tone(m); say(`Šim melnajam taustiņam ir divi nosaukumi: <b>${BLACK[m][0]}</b> jeb <b>${BLACK[m][1]}</b>. Skaņa un taustiņš ir viens un tas pats, bet nosaukums var būt dažāds!`, 'ok'); return; }
+    const i = WH.indexOf(m); sel = { d: 28 + i, m }; acc = 0;
+    ['bS', 'bF', 'b0'].forEach(id => document.getElementById(id).disabled = false);
+    show();
+  });
+  drawStaff(null);
+}
+function alter(a) {
+  if (a === 0) {
+    if (!acc) { say('Bekaru raksta tad, ja jāatceļ diēzs vai bemols. Vispirms paaugstini vai pazemini noti!', 'err'); return; }
+    const was = nameOf(sel.d, acc); acc = 0; show(true);
+    say(`Bekars (♮) atceļ zīmi: „${was}” atkal kļūst par „${M.L[M.letter(sel.d)]}” – baltais taustiņš.`, 'ok'); return;
+  }
+  acc = a; show();
+}
+function show(nat) {
+  kb.reset();
+  kb.paint(sel.m, '#E3EEF9');
+  const m = sel.m + acc, base = M.L[M.letter(sel.d)], nm = nameOf(sel.d, acc);
+  kb.paint(m, acc ? '#C75000' : '#FFC58F');
+  M.tone(m); drawStaff(sel.d, acc, nat);
+  if (!acc) { if (!nat) say(`Nots „${base}”.`); return; }
+  const k = kb.keys.get(m), dir = acc === 1 ? 'pa labi' : 'pa kreisi', verb = acc === 1 ? 'Paaugstinot' : 'Pazeminot';
+  if (!k) { say(`${verb} noti „${base}” par pustoni, iegūsim „${nm}”. Šis taustiņš atrodas ārpus attēlotās klaviatūras.`, 'ok'); return; }
+  if (k.black) {
+    const other = BLACK[m].find(x => x !== nm);
+    say(`${verb} noti „${base}” par pustoni, iegūsim „${nm}” – tas ir melnais taustiņš ${dir}, blakus notij „${base}”. Šo taustiņu sauc arī „${other}”.`, 'ok');
+  } else {
+    const wn = M.L[WH.indexOf(m) % 7];
+    say(`${verb} noti „${base}” par pustoni, iegūsim „${nm}”. Blakus taustiņš ${dir} ir baltais taustiņš „${wn}”, jo starp „mi” un „fa”, kā arī starp „si” un „do” melnā taustiņa nav.`, 'ok');
+  }
+}
+/* ---- 2. Atrodi taustiņu ---- */
+let qs = [], qi = 0, score = 0, done = false;
+function startQuiz() {
+  tab = 2; setTabs(); drawStaff(null);
+  const all = []; for (const m in BLACK) BLACK[m].forEach(n => all.push({ m: +m, n }));
+  qs = M.shuffle(all).slice(0, 8); qi = 0; score = 0; M.teams.reset();
+  ctl.innerHTML = '<button class="btn g" id="nx" disabled>Nākamais ▶</button><span class="score" id="sc"></span>';
+  document.getElementById('nx').onclick = () => { if (qi < qs.length - 1) { qi++; ask(); } else end(); };
+  drawKb(answer); ask();
+}
+function ask() {
+  done = false; kb.reset(); document.getElementById('nx').disabled = true;
+  const Q = qs[qi];
+  txt.innerHTML = `Uzklikšķini uz taustiņa <span class="big">${Q.n}</span>!`;
+  const letterIdx = M.L.indexOf(Q.n.slice(0, -1)), a = Q.n.endsWith('♯') ? 1 : -1;
+  drawStaff(28 + letterIdx, a);
+  say(Q.n.endsWith('♯') ? 'Padoms: diēzs paaugstina par pustoni – meklē taustiņu pa labi.' : 'Padoms: bemols pazemina par pustoni – meklē taustiņu pa kreisi.');
+  document.getElementById('sc').textContent = `Uzdevums ${qi + 1} no ${qs.length} · Pareizi: ${score}` + (M.teams.n ? ` · Atbild ${M.teams.current()}` : '');
+}
+function answer(m) {
+  M.tone(m); if (done) return; done = true;
+  const Q = qs[qi]; kb.paint(Q.m, '#2E7D32'); M.teams.result(m === Q.m);
+  if (m === Q.m) { score++; say(`Pareizi! „${Q.n}” jeb „${BLACK[Q.m].find(x => x !== Q.n)}” – tas pats melnais taustiņš.`, 'ok'); }
+  else { kb.paint(m, '#C62828'); say(`Nē – „${Q.n}” ir zaļais taustiņš.`, 'err'); }
+  document.getElementById('nx').disabled = false;
+  document.getElementById('sc').textContent = `Uzdevums ${qi + 1} no ${qs.length} · Pareizi: ${score}`;
+}
+function end() {
+  txt.innerHTML = `Pabeigts! Pareizas atbildes: <b>${score} no ${qs.length}</b>.`; say('');
+  kb.reset(); drawStaff(null);
+  ctl.innerHTML = '<button class="btn o" id="re">Vēlreiz</button>'; document.getElementById('re').onclick = startQuiz;
+}
+function setTabs() { document.getElementById('t1').className = 'btn ' + (tab === 1 ? 'sel' : 'g'); document.getElementById('t2').className = 'btn ' + (tab === 2 ? 'sel' : 'g'); }
+document.getElementById('t1').onclick = startExplore;
+document.getElementById('t2').onclick = startQuiz;
+window.resetTool = () => (tab === 1 ? startExplore() : startQuiz());
+startExplore();
+</script>
+</body>
+</html>
